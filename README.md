@@ -1,6 +1,6 @@
-# Reconstructing the Z0 Boson: Toy Monte Carlo vs. CERN CMS Open Data
+# Reconstructing the $Z^0$ Boson: Toy Monte Carlo vs. CERN CMS Open Data
 
-A C++ physics analysis pipeline comparing a custom Toy Monte Carlo event generator against real dimuon collision data from the **CERN CMS Open Data** portal to reconstruct the $Z^0 \to \mu+\mu- resonance.
+A C++ physics analysis pipeline comparing a custom Toy Monte Carlo event generator against real dimuon collision data from the **CERN CMS Open Data** portal to reconstruct the $Z^0 \to \mu^+\mu^-$ resonance.
 
 ## Physics & Methodology
 * **Toy Monte Carlo Generator (`generator.cpp`):** Simulates $Z^0 \to \mu^+\mu^-$ decays using a Breit-Wigner mass distribution, angular kinematics, detector momentum smearing, and combinatorial background, exporting events in CMS Open Data CSV format.
